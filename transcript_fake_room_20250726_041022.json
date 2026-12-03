@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "item_380a8418c39f",
+      "type": "message",
+      "role": "user",
+      "content": [
+        "Hello?"
+      ],
+      "interrupted": false,
+      "transcript_confidence": 0.86035156
+    },
+    {
+      "id": "item_5c8a2c62599c",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        "Hello there! How can I help you today?\n"
+      ],
+      "interrupted": false
+    },
+    {
+      "id": "item_4fd0c985460e",
+      "type": "message",
+      "role": "user",
+      "content": [
+        "How are you doing?"
+      ],
+      "interrupted": false,
+      "transcript_confidence": 1.0
+    },
+    {
+      "id": "item_60180022474d",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        "I'm doing great, thank you for asking!  As a large language model, I don't experience emotions in the same way humans do, but I'm functioning optimally and ready to assist you. How are you?\n"
+      ],
+      "interrupted": false
+    },
+    {
+      "id": "item_08ab9e5866a9",
+      "type": "message",
+      "role": "user",
+      "content": [
+        "Alright."
+      ],
+      "interrupted": false,
+      "transcript_confidence": 0.98168945
+    }
+  ]
+}
